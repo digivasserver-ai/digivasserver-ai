@@ -1,5 +1,7 @@
 # Digivas Development
 
+![Digivas terminal banner](./assets/banner.svg)
+
 **Android · Termux · proot · openSUSE Tumbleweed — on a phone, no root, no VM**
 
 Building in the open as **Digivasconnect PTY (LTD)** — South Africa.

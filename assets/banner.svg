@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Digivas Development terminal banner">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .frame { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .title { fill: #8b949e; font: 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .prompt { fill: #3fb950; font: 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .cmd { fill: #e6edf3; font: 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .out { fill: #79c0ff; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .dim { fill: #8b949e; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .accent { fill: #d2a8ff; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .cursor { fill: #3fb950; }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      @keyframes type1 { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+      @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+      .line1 { animation: type1 1.8s steps(42,end) 0.4s both; }
+      .line2 { opacity: 0; animation: fadein 0.5s ease-out 2.4s forwards; }
+      .line3 { opacity: 0; animation: fadein 0.5s ease-out 3.1s forwards; }
+      .line4 { opacity: 0; animation: fadein 0.5s ease-out 3.8s forwards; }
+      .line5 { opacity: 0; animation: fadein 0.5s ease-out 4.5s forwards; }
+      .cur { animation: blink 1s step-end infinite; }
+      .dot-red { fill: #ff5f56; }
+      .dot-yellow { fill: #ffbd2e; }
+      .dot-green { fill: #27c93f; }
+    </style>
+  </defs>
+  <rect class="bg" width="900" height="220" rx="0"/>
+  <rect class="frame" x="18" y="18" width="864" height="184" rx="10"/>
+  <circle class="dot-red" cx="42" cy="40" r="6"/>
+  <circle class="dot-yellow" cx="62" cy="40" r="6"/>
+  <circle class="dot-green" cx="82" cy="40" r="6"/>
+  <text class="title" x="450" y="45" text-anchor="middle">digivas@r12s: ~/dev-lab (openSUSE Tumbleweed · proot · Termux)</text>
+  <line x1="18" y1="60" x2="882" y2="60" stroke="#30363d" stroke-width="1"/>
+
+  <g transform="translate(42,92)">
+    <g class="line1">
+      <text class="prompt" x="0" y="0">$</text>
+      <text class="cmd" x="18" y="0">uname -m &amp;&amp; getprop ro.product.device</text>
+    </g>
+
+    <g class="line2">
+      <text class="out" x="0" y="28">aarch64</text>
+      <text class="dim" x="78" y="28">·</text>
+      <text class="out" x="96" y="28">r12s</text>
+      <text class="dim" x="140" y="28">(Galaxy S24 FE · Android 17 · SDK 37 · no root · no VM)</text>
+    </g>
+
+    <g class="line3">
+      <text class="prompt" x="0" y="58">$</text>
+      <text class="cmd" x="18" y="58">echo "build + harden + contribute — on Android, through Tumbleweed"</text>
+    </g>
+
+    <g class="line4">
+      <text class="accent" x="0" y="86">build + harden + contribute — on Android, through Tumbleweed</text>
+    </g>
+
+    <g class="line5">
+      <text class="prompt" x="0" y="114">$</text>
+      <rect class="cursor cur" x="18" y="102" width="9" height="16" rx="1"/>
+    </g>
+  </g>
+</svg>
