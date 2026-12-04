@@ -23,7 +23,7 @@ environment and has to run in it.
 
 - **[durable-sh](https://github.com/digivasserver-ai/durable-sh)** — shell primitives for
   environments that kill short-lived processes: inherited signal immunity, atomic writes,
-  parent-shell retries, git lock recovery. MIT, 18/18 tests, [tagged releases](https://github.com/digivasserver-ai/durable-sh/releases).
+  parent-shell retries, git lock recovery. MIT, 24/24 tests, [tagged releases](https://github.com/digivasserver-ai/durable-sh/releases).
 - **[Signal 36: the Android profiler that kills your shell scripts](https://digivasserver-ai.github.io/signal-36.html)** —
   why `git`, `python3` and `rpm` randomly exit 164. Includes a PoC that captured the sender
   live — `traced_perf`, uid 9999, delivering via `sigqueue` — rather than inferring it.
