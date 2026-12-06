@@ -58,6 +58,13 @@ measured, and written up:
   1.632/1.728 GHz within hours, and later absent entirely. Any recorded cap figure on this
   device is a timestamped sample, never a fact — which is a better thing to tell someone
   than a number that expires.
+- **A full IDE, not just a toolchain.** IntelliJ IDEA 2025.3's native `linuxARM64` build
+  installs and runs in this proot with no root and no desktop environment, served over VNC
+  on loopback (and to a browser via noVNC). The bundled JetBrains Runtime cannot initialise
+  GTK here — six plausible causes were refuted before `-Djdk.gtk.verbose=true` showed the
+  only variable was the JVM itself. Cost stated plainly: JCEF stays disabled on a system JDK.
+  → [intellij-on-proot](https://github.com/digivasserver-ai/intellij-on-proot) ·
+  [write-up](https://digivasserver-ai.github.io/intellij-on-proot.html)
 
 Toolchain I build with, all native aarch64 from Termux: `aapt2`, `d8`, `javac` (JDK 17),
 `apksigner`, `jadx`, `apktool`. Plus ADB, Shizuku, and the request-router verb layer that
