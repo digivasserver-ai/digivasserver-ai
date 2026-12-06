@@ -90,6 +90,11 @@ and collaborators who want durable, testable open-source tooling — reach me by
   for agent identity, memory, progress logs and context packs across LLM sessions.
 - A private Android/Termux assistant lab with versioned state, audit logs and device
   integrations. An ongoing workspace, not a public product.
+- **Braintrust MCP integration** ([braintrustdata](https://github.com/braintrustdata)) —
+  wired Braintrust's hosted MCP server into my OpenCode coding agent: 60 tools (SQL over
+  project logs, datasets, evals, prompts, Topics automations) callable from the terminal,
+  plus the `bt` CLI and a first trace verified on the server. A platform integration, not
+  an upstream patch.
 
 ## Kotlin & Android
 
