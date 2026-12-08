@@ -2,7 +2,8 @@
 
 ![Digivas terminal banner](./assets/banner.svg)
 
-**Android · Termux · proot · openSUSE Tumbleweed — on a phone, no root, no VM**
+**Full openSUSE Tumbleweed on Android · integrated AI · kernel-map compute · Exynos silicon measured**  
+_on a phone, no root, no VM_
 
 Building in the open as **Digivasconnect PTY (LTD)** — South Africa.
 
@@ -20,6 +21,11 @@ cannot be rebooted, upgraded, or re-provisioned has to be engineered differently
 writes instead of tmp files, retries in the parent shell, supervised services, state that
 survives a crash, and evidence that survives a claim. Every project below came out of that
 environment and has to run in it.
+
+It is a **self-hosted cognitive runtime** on hardware I own: the AI is hosted locally and
+ticks continuously over a corpus it only ever appends to, and a conclusion is admitted to
+the archive only when it carries its own evidence, boundary and falsifier. Confidence gates
+action; it never replaces custody of the record.
 
 ## Start here
 
@@ -93,6 +99,13 @@ and collaborators who want durable, testable open-source tooling — reach me by
 - **Self-maintaining memory layer (v2)** — 10 observation types, causal/trend/context
   reasoning chains, a goals system, external input ingestion, and self-evaluation that
   writes a correction when a prediction fails.
+- **Attention as a measured fraction** (`lab-time`) — a confidence-gated pulse loop: each
+  interval is recorded as `attended`, `blind` or `unobserved`, a prediction made on one
+  beat is checked on the next, and confidence decides whether the loop relays or holds. A
+  local 0.8B GGUF model acts only as a narrow classifier/router, never as the governor.
+  The defect that shaped it is kept in the record: the archive first stamped a 20-minute
+  outage as `attended`, so most of a claimed-aware window was time nothing was watching.
+  Measured awareness is 0.088, not the 1.000 the old rows implied.
 - **[PROXY-JOURNAL](https://github.com/digivasserver-ai/PROXY-JOURNAL)** — a portable JS CLI
   for agent identity, memory, progress logs and context packs across LLM sessions.
 - A private Android/Termux assistant lab with versioned state, audit logs and device
