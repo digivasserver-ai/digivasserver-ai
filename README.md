@@ -2,30 +2,30 @@
 
 ![Digivas terminal banner](./assets/banner.svg)
 
-**Full openSUSE Tumbleweed on Android · integrated AI · kernel-map compute · Exynos silicon measured**  
-_on a phone, no root, no VM_
+**AI systems integration, learning and orchestration — across Linux, Windows and Android.**
 
 Building in the open as **Digivasconnect PTY (LTD)** — South Africa.
+**Digivas Connect** is the practice; this is its public work log.
 
 **[digivasserver-ai.github.io](https://digivasserver-ai.github.io/)** · [X](https://x.com/DIGIvasCoNNeCt) · [digivas.server@gmail.com](mailto:digivas.server@gmail.com)
 
-## The work
+## What I do
 
-My daily machine is a **Galaxy S24 FE (SM-S721B / r12s)** — Android 17, SDK 37, Exynos 2400,
-aarch64, kernel `6.1.162-android14-11`, verified boot green, locked bootloader, SELinux
-enforcing. Inside it runs **Termux**, and inside Termux a full **openSUSE Tumbleweed**
-userspace via **proot**, built by the Android SDK's own toolchain.
+**AI systems & integration.** MCP servers, agent memory with the guardrails written in code, multi-model and multi-tool wiring, local inference. The AI runs where I can watch it: versioned state, an audit trail, a kill switch, and a confidence gate before anything is allowed to act.
 
-That is not a novelty. It is a constraint I work inside on purpose, because a host that
-cannot be rebooted, upgraded, or re-provisioned has to be engineered differently: atomic
-writes instead of tmp files, retries in the parent shell, supervised services, state that
-survives a crash, and evidence that survives a claim. Every project below came out of that
-environment and has to run in it.
+**AI learning & workshops.** Teaching AI systems in practice — building agents, writing the guardrails, and the evidence discipline that keeps a system honest when it is wrong. Workshops are in development; an outline will be published when it is ready.
 
-It is a **self-hosted cognitive runtime** on hardware I own: the AI is hosted locally and
-ticks continuously over a corpus it only ever appends to, and a conclusion is admitted to
-the archive only when it carries its own evidence, boundary and falsifier. Confidence gates
-action; it never replaces custody of the record.
+**Condition design.** Designing the conditions an AI operates under: context architecture, instructions, constraints, evidence rules, gates and evaluation — so behaviour is predictable in a domain, not just impressive in a demo.
+
+**Work orchestration.** Coordinating agents, services and people around a process: routing, supervision, heartbeats, checkpoints and recovery that assumes something will fail.
+
+**Platforms:** Linux (openSUSE Tumbleweed is my daily driver), Windows, and Android — including software and hardware integration across them.
+
+## How I work: the constraint
+
+My daily machine happens to be a **Galaxy S24 FE (SM-S721B / r12s)** — Android 17, SDK 37, Exynos 2400, aarch64, kernel `6.1.162-android14-11`, verified boot green, locked bootloader, SELinux enforcing. Inside it runs **Termux**, and inside Termux a full **openSUSE Tumbleweed** userspace via **proot**, built by the Android SDK's own toolchain.
+
+That is not the whole story, and it is not a novelty. It is a constraint I work inside on purpose, because a host that cannot be rebooted, upgraded, or re-provisioned has to be engineered differently: atomic writes instead of tmp files, retries in the parent shell, supervised services, state that survives a crash, and evidence that survives a claim. Every project below came out of that environment and has to run in it.
 
 ## Start here
 
@@ -43,10 +43,10 @@ action; it never replaces custody of the record.
   chains, and commits itself to git. Guardrails (scope, rate, decency, audit, kill switch)
   built in, not retrofitted.
 
-## Android, Termux, proot — what I actually maintain
+## Platform work: Android, Termux, proot
 
-The Android stack is where most of my reverse-engineering and systems work lives. Recent,
-measured, and written up:
+Android is one of the three platforms I work on, and where most of the systems and
+reverse-engineering work lives. Recent, measured, and written up:
 
 - **proot's boundary.** Android isolates userspace with a 39-bit TTBR0/TTBR1 split and
   `CONFIG_ARM64_SW_TTBR0_PAN`, so a userspace process has no mapping into kernel memory —
@@ -99,13 +99,6 @@ and collaborators who want durable, testable open-source tooling — reach me by
 - **Self-maintaining memory layer (v2)** — 10 observation types, causal/trend/context
   reasoning chains, a goals system, external input ingestion, and self-evaluation that
   writes a correction when a prediction fails.
-- **Attention as a measured fraction** (`lab-time`) — a confidence-gated pulse loop: each
-  interval is recorded as `attended`, `blind` or `unobserved`, a prediction made on one
-  beat is checked on the next, and confidence decides whether the loop relays or holds. A
-  local 0.8B GGUF model acts only as a narrow classifier/router, never as the governor.
-  The defect that shaped it is kept in the record: the archive first stamped a 20-minute
-  outage as `attended`, so most of a claimed-aware window was time nothing was watching.
-  Measured awareness is 0.088, not the 1.000 the old rows implied.
 - **[PROXY-JOURNAL](https://github.com/digivasserver-ai/PROXY-JOURNAL)** — a portable JS CLI
   for agent identity, memory, progress logs and context packs across LLM sessions.
 - A private Android/Termux assistant lab with versioned state, audit logs and device
