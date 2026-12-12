@@ -5,7 +5,7 @@
 **AI systems integration, learning and orchestration — across Linux, Windows and Android.**
 
 Building in the open as **Digivasconnect PTY (LTD)** — South Africa.
-**Digivas Connect** is the practice; this is its public work log.
+**Digivas Connect** is the practice — [the umbrella repo](https://github.com/digivasserver-ai/digivas-connect) says what that means; this is its public work log.
 
 **[digivasserver-ai.github.io](https://digivasserver-ai.github.io/)** · [X](https://x.com/DIGIvasCoNNeCt) · [digivas.server@gmail.com](mailto:digivas.server@gmail.com)
 
