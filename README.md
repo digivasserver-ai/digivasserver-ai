@@ -111,6 +111,7 @@ and collaborators who want durable, testable open-source tooling — reach me by
 
 ## Kotlin & Android
 
+- **DeepSync PureShell — native PTY shell on Android** — a real PTY-backed BusyBox shell running inside a single app sandbox on the real kernel; not an emulator, not a container, not a VM (the terminal emulator is display-only). Built, installed, running. [Animated display](https://digivasserver-ai.github.io/deepsync-pureshell.html).
 - [microG remote DroidGuard experiment](https://github.com/microg/GmsCore/pull/3750) — see the
   table above; closed unmerged, verdict unverified.
 - [UpgradeAll ARM64 build investigation](https://github.com/DUpdateSystem/UpgradeAll/pull/529) —
