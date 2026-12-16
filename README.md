@@ -7,7 +7,7 @@
 Building in the open as **Digivasconnect PTY (LTD)** — South Africa.
 **Digivas Connect** is the practice — [the umbrella repo](https://github.com/digivasserver-ai/digivas-connect) says what that means; this is its public work log.
 
-**[digivasserver-ai.github.io](https://digivasserver-ai.github.io/)** · [X](https://x.com/DIGIvasCoNNeCt) · [digivas.server@gmail.com](mailto:digivas.server@gmail.com)
+**[digivasserver-ai.github.io](https://digivasserver-ai.github.io/)** · [X](https://x.com/DigiDevTeam) · [digivas.server@gmail.com](mailto:digivas.server@gmail.com)
 
 ## What I do
 
@@ -111,7 +111,7 @@ and collaborators who want durable, testable open-source tooling — reach me by
 
 ## Kotlin & Android
 
-- **DeepSync PureShell — native PTY shell on Android** — a real PTY-backed BusyBox shell running inside a single app sandbox on the real kernel; not an emulator, not a container, not a VM (the terminal emulator is display-only). Built, installed, running. [Animated display](https://digivasserver-ai.github.io/deepsync-pureshell.html).
+- **[PureShell](https://github.com/digivasserver-ai/pureshell) — shell as a capability for Android** — a real PTY-backed shell running in-process inside a single app sandbox on the real kernel; not an emulator, not a container, not a VM. Embeddable Apache-2.0 SDK (conformance suite, differential testing, ARM CI), no root, no proot, no GPL. Built, installed, running on the lab device; Maven publication in preparation. [Animated display](https://digivasserver-ai.github.io/deepsync-pureshell.html).
 - [microG remote DroidGuard experiment](https://github.com/microg/GmsCore/pull/3750) — see the
   table above; closed unmerged, verdict unverified.
 - [UpgradeAll ARM64 build investigation](https://github.com/DUpdateSystem/UpgradeAll/pull/529) —
