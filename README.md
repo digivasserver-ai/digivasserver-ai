@@ -136,3 +136,7 @@ only, they never touch a live gateway or bypass any authorization:
 I write down what I could not verify, and I separate working prototypes from shipped
 features. Every line in my docs is tagged `VERIFIED`, `RECORDED`, or `DEFECT` — including
 the mistakes, which are usually the reusable part.
+
+---
+
+© 2026 Digivasconnect (Pty) Ltd — original work; each repository carries its own open-source license.
