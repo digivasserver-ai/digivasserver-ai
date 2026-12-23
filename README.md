@@ -63,9 +63,14 @@ Native aarch64 from Termux: `aapt2`, `d8`, `javac` (JDK 17), `apksigner`, `jadx`
 
 | project | state |
 |---|---|
-| [memanto #1911](https://github.com/moorcheh-ai/memanto/pull/1911) | **merged** — host-header hardening protecting browser-cookie memory and UI routes, with regression tests |
-| [microG GmsCore #3750](https://github.com/microg/GmsCore/pull/3750) | **closed unmerged** — Kotlin-side session work and a reference server; mirror CI passed Debug + Release; the on-device Play Integrity verdict was never verified |
-| [UpgradeAll #529](https://github.com/DUpdateSystem/UpgradeAll/pull/529) | **open** — an ARM64 Kotlin module compiled on an Android phone using Termux's native `aapt2`; a full APK/Rust build has not passed on this host |
+| [moorcheh-ai/memanto #1911](https://github.com/moorcheh-ai/memanto/pull/1911) | **merged** — host-header hardening protecting browser-cookie memory and UI routes, with regression tests |
+| [jackpal/gateway #53](https://github.com/jackpal/gateway/pull/53) | **open** — Linux: find the default route in Android policy tables (`RTA_TABLE 1055`) when it is not in `main`, where the netlink fallback currently drops it |
+| [DUpdateSystem/UpgradeAll #529](https://github.com/DUpdateSystem/UpgradeAll/pull/529) | **open** — an ARM64 Kotlin module compiled on an Android phone using Termux's native `aapt2`; a full APK/Rust build has not passed on this host |
+| [chrisjohntapp/suse-mcp #1](https://github.com/chrisjohntapp/suse-mcp/pull/1), [#2](https://github.com/chrisjohntapp/suse-mcp/pull/2), [#3](https://github.com/chrisjohntapp/suse-mcp/pull/3) | **open** — SUSE paths + real RPM macro sources; consolidated tools wired to their real signatures; command detection via `shutil.which` |
+| [microG GmsCore #3750](https://github.com/microg/GmsCore/pull/3750) | **closed unmerged** — Kotlin-side session work and a reference server; mirror CI passed Debug + Release; the on-device Play Integrity verdict was never verified (also #3747, #3748 closed unmerged) |
+| [DUpdateSystem/UpgradeAll #528](https://github.com/DUpdateSystem/UpgradeAll/pull/528) | **closed unmerged** — signal-36 guard for Gradle builds |
+
+Also closed unmerged: memanto #1700, #1718, #1632; UpgradeAll-rules #213; OphirPay #609.
 
 Queued, unposted patches are kept queued until they are re-measured against the current source. I would rather be slow and correct than fast and wrong.
 
