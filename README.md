@@ -1,5 +1,7 @@
 # Digivas Connect
 
+![Digivas Connect — mission, rabbit-hole posture, and evidence discipline](./assets/banner.svg)
+
 **AI systems integration, learning and orchestration — across Linux, Windows and Android.**
 
 Building in the open as **Digivasconnect PTY (LTD)** · South Africa.
