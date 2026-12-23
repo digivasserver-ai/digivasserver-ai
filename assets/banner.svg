@@ -1,62 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Digivas Development terminal banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Digivas Connect — AI systems integration, learning and orchestration. A terminal readout: mission, rabbit-hole posture, and evidence discipline.">
   <defs>
     <style>
       .bg { fill: #0d1117; }
       .frame { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
       .title { fill: #8b949e; font: 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-      .prompt { fill: #3fb950; font: 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-      .cmd { fill: #e6edf3; font: 15px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-      .out { fill: #79c0ff; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-      .dim { fill: #8b949e; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-      .accent { fill: #d2a8ff; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .prompt { fill: #3fb950; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .cmd { fill: #e6edf3; font: 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .out { fill: #79c0ff; font: 13.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .dim { fill: #8b949e; font: 13.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .accent { fill: #d2a8ff; font: 13.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .ok { fill: #3fb950; font: 13.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .warn { fill: #e3b341; font: 13.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .bad { fill: #f85149; font: 13.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
       .cursor { fill: #3fb950; }
       @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
       @keyframes type1 { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
       @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-      .line1 { animation: type1 1.8s steps(42,end) 0.4s both; }
-      .line2 { opacity: 0; animation: fadein 0.5s ease-out 2.4s forwards; }
-      .line3 { opacity: 0; animation: fadein 0.5s ease-out 3.1s forwards; }
-      .line4 { opacity: 0; animation: fadein 0.5s ease-out 3.8s forwards; }
-      .line5 { opacity: 0; animation: fadein 0.5s ease-out 4.5s forwards; }
+      .line1 { animation: type1 1.6s steps(36,end) 0.4s both; }
+      .line2 { opacity: 0; animation: fadein 0.45s ease-out 2.1s forwards; }
+      .line3 { opacity: 0; animation: fadein 0.45s ease-out 2.7s forwards; }
+      .line4 { opacity: 0; animation: fadein 0.45s ease-out 3.3s forwards; }
+      .line5 { opacity: 0; animation: fadein 0.45s ease-out 3.9s forwards; }
+      .line6 { opacity: 0; animation: fadein 0.45s ease-out 4.5s forwards; }
+      .line7 { opacity: 0; animation: fadein 0.45s ease-out 5.1s forwards; }
       .cur { animation: blink 1s step-end infinite; }
       .dot-red { fill: #ff5f56; }
       .dot-yellow { fill: #ffbd2e; }
       .dot-green { fill: #27c93f; }
+      .rabbit { fill: none; stroke: #d2a8ff; stroke-width: 1.2; opacity: 0.85; }
+      .rabbit-eye { fill: #d2a8ff; opacity: 0.9; }
     </style>
   </defs>
-  <rect class="bg" width="900" height="220" rx="0"/>
-  <rect class="frame" x="18" y="18" width="864" height="184" rx="10"/>
+  <rect class="bg" width="900" height="240" rx="0"/>
+  <rect class="frame" x="18" y="18" width="864" height="204" rx="10"/>
   <circle class="dot-red" cx="42" cy="40" r="6"/>
   <circle class="dot-yellow" cx="62" cy="40" r="6"/>
   <circle class="dot-green" cx="82" cy="40" r="6"/>
-  <text class="title" x="450" y="45" text-anchor="middle">digivas@r12s: ~/dev-lab (openSUSE Tumbleweed · proot · Termux)</text>
+  <text class="title" x="450" y="45" text-anchor="middle">digivas-connect — dev-lab  ·  Linux · Windows · Android</text>
   <line x1="18" y1="60" x2="882" y2="60" stroke="#30363d" stroke-width="1"/>
+
+  <!-- small rabbit-hole mark (a burrow / rabbit ears) -->
+  <g transform="translate(800,118)" aria-hidden="true">
+    <path class="rabbit" d="M0 28 C0 18 6 14 14 14 C18 14 22 16 24 20 C26 16 30 14 34 14 C42 14 48 18 48 28 C48 38 38 44 24 44 C10 44 0 38 0 28 Z"/>
+    <path class="rabbit" d="M16 16 C14 6 16 -2 20 -6 C22 -2 24 6 24 16"/>
+    <path class="rabbit" d="M32 16 C30 6 32 -2 28 -6 C26 -2 24 6 24 16"/>
+    <circle class="rabbit-eye" cx="18" cy="26" r="1.6"/>
+    <circle class="rabbit-eye" cx="30" cy="26" r="1.6"/>
+    <path class="rabbit" d="M22 32 C24 34 26 32 26 32"/>
+    <path class="rabbit" d="M-10 44 L58 44" opacity="0.5"/>
+    <path class="rabbit" d="M6 44 C10 54 18 58 24 60 C30 58 38 54 42 44" opacity="0.35"/>
+  </g>
 
   <g transform="translate(42,92)">
     <g class="line1">
       <text class="prompt" x="0" y="0">$</text>
-      <text class="cmd" x="18" y="0">uname -m &amp;&amp; getprop ro.product.device</text>
+      <text class="cmd" x="18" y="0">echo "$MISSION"</text>
     </g>
 
     <g class="line2">
-      <text class="out" x="0" y="28">aarch64</text>
-      <text class="dim" x="78" y="28">·</text>
-      <text class="out" x="96" y="28">r12s</text>
-      <text class="dim" x="140" y="28">(Galaxy S24 FE · Android 17 · SDK 37 · no root · no VM)</text>
+      <text class="out" x="0" y="28">AI systems integration, learning &amp; orchestration — across Linux, Windows and Android.</text>
     </g>
 
     <g class="line3">
       <text class="prompt" x="0" y="58">$</text>
-      <text class="cmd" x="18" y="58">echo "build + harden + contribute — on Android, through Tumbleweed"</text>
+      <text class="cmd" x="18" y="58">cat posture.txt</text>
     </g>
 
     <g class="line4">
-      <text class="accent" x="0" y="86">build + harden + contribute — on Android, through Tumbleweed</text>
+      <text class="accent" x="0" y="84">in the rabbit hole:</text>
+      <text class="dim" x="158" y="84">no finish line — the whole picture is never fully collected. measure · tag · keep digging.</text>
     </g>
 
     <g class="line5">
       <text class="prompt" x="0" y="114">$</text>
-      <rect class="cursor cur" x="18" y="102" width="9" height="16" rx="1"/>
+      <text class="cmd" x="18" y="114">status --evidence</text>
+    </g>
+
+    <g class="line6">
+      <text class="ok" x="0" y="140">VERIFIED</text>
+      <text class="dim" x="72" y="140">measured</text>
+      <text class="warn" x="150" y="140">RECORDED</text>
+      <text class="dim" x="224" y="140">observed</text>
+      <text class="bad" x="304" y="140">DEFECT</text>
+      <text class="dim" x="356" y="140">named, not hidden</text>
+      <text class="dim" x="500" y="140">·  the constraint is the method</text>
+    </g>
+
+    <g class="line7">
+      <text class="prompt" x="0" y="168">$</text>
+      <rect class="cursor cur" x="18" y="157" width="9" height="15" rx="1"/>
     </g>
   </g>
 </svg>
