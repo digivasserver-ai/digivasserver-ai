@@ -80,6 +80,12 @@ Queued, unposted patches are kept queued until they are re-measured against the 
 - [screen-mic-live](https://github.com/digivasserver-ai/screen-mic-live) — Android screen + mic → live API, shell-privileged capture, no install, no root.
 - [ci-repro](https://github.com/digivasserver-ai/ci-repro) — Gradle CI reference (build / artifact / release / dependency-submission / CodeQL).
 
+## GitHub Pages map (2026-12-24)
+
+- [wiki/GITHUB-PAGES-20261224.md](https://github.com/digivasserver-ai/dev-lab-memory/blob/master/wiki/GITHUB-PAGES-20261224.md) — the GitHub Pages map; file/URL lists and the "Current work" items are link steps with status dots (🟢 = HTTP 200, 🔴 = down).
+- **PureShell `docs/*.md` are not deployed** (404 on the live site); the PureShell nav links the rendered `.html` pages instead (all 200).
+- The atomic-write rule for tracked files now includes the durable step: fsync the tmp file, then after `os.replace` fsync the containing directory (a rename is not durable until the dir fsync).
+
 Everything here is MIT/Apache-2.0 unless a repo says otherwise. Every claim in the notes is tagged `VERIFIED`, `RECORDED`, or `DEFECT` — including the mistakes, which are usually the reusable part.
 
 ---
