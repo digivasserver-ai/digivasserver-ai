@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Digivas Connect avatar — works at 16x16 (favicon) up to 400x400 (profile).
+     Rabbit-hole mark + terminal node. Brand colors: signal #ff79c6, second #bd93f9,
+     ok #50fa7b, bg #1e1e2e. Circular crop safe. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .bg { fill: #1e1e2e; }
+      .panel { fill: #2a2a3e; }
+      .signal { fill: #ff79c6; }
+      .second { fill: #bd93f9; }
+      .ok { fill: #50fa7b; }
+      .text { fill: #e6e6f0; }
+    </style>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff79c6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1e1e2e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background circle -->
+  <circle cx="512" cy="512" r="512" class="bg"/>
+
+  <!-- soft glow behind the mark -->
+  <circle cx="512" cy="512" r="340" fill="url(#glow)"/>
+
+  <!-- inner panel (terminal window feel) -->
+  <rect x="200" y="200" width="624" height="624" rx="96" class="panel"/>
+
+  <!-- traffic-light dots (top-left of panel) -->
+  <circle cx="268" cy="268" r="20" class="signal"/>
+  <circle cx="308" cy="268" r="20" fill="#f39c12"/>
+  <circle cx="348" cy="268" r="20" class="ok"/>
+
+  <!-- rabbit-hole mark: burrow + ears -->
+  <g transform="translate(512, 512)">
+    <!-- burrow body -->
+    <path d="M-130 40 C-130 24 -96 16 -76 16 C-60 16 -52 18 -46 26 C-50 18 -60 14 -80 14 C-100 14 -120 20 -120 36 C-120 52 -110 60 -90 60 C-70 60 -52 56 -46 48 C-50 40 -60 36 -80 36 C-100 36 -120 42 -120 58 C-120 74 -110 82 -90 82 C-70 82 -52 78 -46 70 C-50 62 -60 58 -80 58 C-100 58 -120 54 -120 40 Z" class="second"/>
+    <!-- left ear -->
+    <path d="M-100 16 C-102 2 -98 -12 -94 -20 C-90 -22 -84 -10 -86 0 Z" class="signal"/>
+    <!-- right ear -->
+    <path d="M100 16 C102 2 98 -12 94 -20 C90 -22 84 -10 86 0 Z" class="signal"/>
+    <!-- eyes -->
+    <circle cx="-40" cy="44" r="14" class="text"/>
+    <circle cx="40" cy="44" r="14" class="text"/>
+    <circle cx="-40" cy="44" r="7" class="bg"/>
+    <circle cx="40" cy="44" r="7" class="bg"/>
+    <!-- smile / tunnel -->
+    <path d="M-50 70 C-50 82 -30 90 0 90 C30 90 50 82 50 70" fill="none" stroke="#ff79c6" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- terminal node: ">" prompt + dot -->
+  <g transform="translate(620, 720)">
+    <text x="0" y="0" font-family="ui-monospace, monospace" font-size="56" fill="#50fa7b">&gt;</text>
+    <circle cx="60" cy="-8" r="12" fill="#bd93f9"/>
+  </g>
+
+  <!-- small signal accent dot bottom-right -->
+  <circle cx="860" cy="860" r="24" class="signal" opacity="0.9"/>
+</svg>
