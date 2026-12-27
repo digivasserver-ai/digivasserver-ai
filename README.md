@@ -5,7 +5,7 @@
 **AI systems integration, learning and orchestration — across Linux, Windows and Android.**
 
 Building in the open as **Digivasconnect PTY (LTD)** · South Africa.  
-This is the public work log of the **Digivas Dev Project** — the engineering arm of [Digivas Connect](https://github.com/digivasserver-ai/digivas-connect) (the umbrella).
+This is the public work log of the **Digivas Dev Project** — the engineering arm of Digivas Connect (the umbrella brand). Digivas Connect is the lab's design system and identity; its code is developed in the open-source forks listed under Upstream.
 
 [digivasserver-ai.github.io](https://digivasserver-ai.github.io/) · [X](https://x.com/DigiDevTeam) · [digivas.server@gmail.com](mailto:digivas.server@gmail.com)
 
