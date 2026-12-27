@@ -70,7 +70,7 @@ Queued, unposted patches stay queued until re-measured against current source. I
 
 ## GitHub Pages map
 
-[wiki/GITHUB-PAGES-20261224.md](https://github.com/digivasserver-ai/dev-lab-memory/blob/master/wiki/GITHUB-PAGES-20261224.md) — the GitHub Pages map; file/URL lists and "Current work" items are link steps with status dots (🟢 = HTTP 200, 🔴 = down).
+wiki/GITHUB-PAGES-20261224.md — the GitHub Pages map; file/URL lists and "Current work" items are link steps with status dots (🟢 = HTTP 200, 🔴 = down).
 
 ---
 
